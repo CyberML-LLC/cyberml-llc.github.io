@@ -54,6 +54,7 @@ header.site nav { display: flex; flex-wrap: wrap; align-items: center; justify-c
 .hero .art { flex: 1 1 240px; display: flex; justify-content: center; }
 .hero .art img { width: 240px; height: 240px; border-radius: 54px; box-shadow: 0 24px 80px rgba(214, 51, 108, 0.25), 0 0 0 1px var(--line-2); }
 .hero h1 { margin: 0; font-size: clamp(44px, 6vw, 72px); line-height: 1.04; letter-spacing: -0.03em; }
+.hero h1 .tm { font-size: 0.32em; font-weight: 500; vertical-align: super; margin-left: 2px; color: var(--muted); }
 .hero .tagline { margin: 14px 0 0; font-size: 22px; color: var(--gold); font-style: italic; }
 .hero .lede { margin: 24px 0 0; max-width: 620px; font-size: 19px; color: var(--muted); }
 .actions { margin-top: 36px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
