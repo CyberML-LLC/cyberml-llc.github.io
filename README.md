@@ -2,13 +2,17 @@
 
 Website for CyberML — applied AI consulting (Generative AI, LLMs, RAG, multi-agent systems and evaluation).
 
-A single static page (`index.html`) served by GitHub Pages. No build step.
+Static pages served by GitHub Pages. No build step.
 
 ## Structure
 
 ```
 index.html        the site
 assets/logo.jpg   logo, favicon and social preview image
+subrosa/          Subrosa product pages (own stylesheet, same header and footer)
+  index.html        product overview
+  support/          support page: contact alias and FAQ (App Store "Support URL")
+  privacy/          privacy policy (App Store "Privacy Policy URL")
 .nojekyll         serve files as-is (skip Jekyll)
 ```
 
@@ -23,3 +27,10 @@ To serve the site at `cyberml.ai`:
 1. In the repo, go to **Settings → Pages → Custom domain** and enter `cyberml.ai`. (This adds a `CNAME` file.)
 2. At your DNS provider, point the apex domain at GitHub Pages with four `A` records: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`. Add a `CNAME` record for `www` pointing to `cyberml-llc.github.io`.
 3. Once DNS resolves, tick **Enforce HTTPS**.
+
+## Subrosa pages
+
+- Support: https://www.cyberml.ai/subrosa/support/
+- Privacy policy: https://www.cyberml.ai/subrosa/privacy/
+
+The privacy policy mirrors the Privacy page inside the app (`Subrosa/Legal/LegalDocument.swift` in the app repo). Change both together and update the "Last updated" date. When the app is live, swap the "Coming soon to the App Store" label on `subrosa/index.html` for the App Store link.
