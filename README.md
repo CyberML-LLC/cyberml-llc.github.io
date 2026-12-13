@@ -13,6 +13,7 @@ subrosa/          Subrosa product pages (own stylesheet, same header and footer)
   index.html        product overview
   support/          support page: contact alias and FAQ (App Store "Support URL")
   privacy/          privacy policy (App Store "Privacy Policy URL")
+macguardian/      MacGuardian product page (download, install steps)
 .nojekyll         serve files as-is (skip Jekyll)
 ```
 
@@ -34,3 +35,7 @@ To serve the site at `cyberml.ai`:
 - Privacy policy: https://www.cyberml.ai/subrosa/privacy/
 
 The privacy policy mirrors the Privacy page inside the app (`Subrosa/Legal/LegalDocument.swift` in the app repo). Change both together and update the "Last updated" date. When the app is live, swap the "Coming soon to the App Store" label on `subrosa/index.html` for the App Store link.
+
+## MacGuardian downloads
+
+The MacGuardian source is private; its `.dmg` is published as a GitHub Release of **this** public repo, tagged `macguardian-vX.Y.Z`, with the asset always named `MacGuardian.dmg`. The page and the homepage card link to `releases/latest/download/MacGuardian.dmg`, which serves the newest non-pre-release release, so keep releases in this repo for MacGuardian only (or switch those links to a versioned URL). Publish with `scripts/publish-dmg.sh` in the MacGuardian repo.
