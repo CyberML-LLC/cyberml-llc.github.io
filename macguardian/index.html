@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MacGuardian: malware scanner for macOS — CyberML</title>
+<meta name="description" content="MacGuardian is a malware scanner for macOS built on Apple's XProtect rules, with a persistence inventory, code-signing checks, real-time monitoring and a quarantine you can always roll back.">
+<meta property="og:title" content="MacGuardian: malware scanner for macOS">
+<meta property="og:description" content="Find Mac malware without removing legitimate software by mistake. Free download for Apple Silicon and Intel Macs.">
+<meta property="og:image" content="https://www.cyberml.ai/macguardian/icon-512.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A0E13">
+<link rel="icon" href="/macguardian/icon-128.png" type="image/png">
+<link rel="apple-touch-icon" href="/macguardian/icon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/macguardian/macguardian.css">
+</head>
+<body>
+
+<header class="site">
+<nav aria-label="Main" class="wrap">
+<a class="home" href="/"><img src="/assets/logo.jpg" alt="" width="44" height="44"><span>CyberML</span></a>
+<div class="links">
+<a href="/#services">Services</a>
+<a href="/#work">Work</a>
+<a href="/#products" aria-current="page">Products</a>
+<a href="/#about">About</a>
+<a href="/#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<div class="product-bar">
+<div class="wrap">
+<a class="name" href="/macguardian/"><img src="/macguardian/icon-128.png" alt="">MacGuardian</a>
+<a class="tab" href="#features">Features</a>
+<a class="tab" href="#install">Install</a>
+<a class="tab" href="https://github.com/CyberML-LLC/cyberml-llc.github.io/releases?q=macguardian">Releases</a>
+</div>
+</div>
+
+<main>
+<div class="wrap">
+<section class="hero">
+<div class="copy">
+<p class="eyebrow">A CyberML product · macOS 14 or later</p>
+<h1>MacGuardian</h1>
+<p class="tagline">Find Mac malware, keep everything else.</p>
+<p class="lede">A malware scanner for macOS built on the signals that matter on a Mac: Apple's own XProtect rules, startup items, code signatures and notarization. Nothing is ever deleted, so anything it quarantines can be put back.</p>
+<div class="actions">
+<a class="btn primary" href="https://github.com/CyberML-LLC/cyberml-llc.github.io/releases/latest/download/MacGuardian.dmg">Download for Mac</a>
+<a class="btn ghost" href="#install">Install steps</a>
+</div>
+<p class="meta">Free · Universal: Apple Silicon and Intel · <a href="https://github.com/CyberML-LLC/cyberml-llc.github.io/releases?q=macguardian" style="color: var(--faint)">Release notes and checksums</a></p>
+</div>
+<div class="art"><img src="/macguardian/icon-512.png" alt="MacGuardian app icon: a shield" width="240" height="240"></div>
+</section>
+</div>
+
+<section class="band alt" id="features">
+<div class="wrap">
+<p class="eyebrow">Features</p>
+<h2>Built to catch malware without false alarms.</h2>
+<div class="grid">
+
+<article class="feature">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg>
+<h3>Apple's XProtect rules</h3>
+<p>Evaluates the full XProtect YARA rule set that ships with macOS, byte patterns as well as hashes, plus your own YARA rules if you add them.</p>
+</article>
+
+<article class="feature">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"></path><circle cx="19" cy="18" r="2"></circle></svg>
+<h3>Startup items inventory</h3>
+<p>Checks LaunchAgents and LaunchDaemons, login items, cron, shell startup files, configuration profiles, browser extensions and system extensions.</p>
+</article>
+
+<article class="feature">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 8h8M8 12h8M8 16h4"></path><path d="M15 16l1.5 1.5L19 15"></path></svg>
+<h3>Signing and notarization</h3>
+<p>Flags unsigned, ad-hoc, broken, revoked and unnotarized code, and risky entitlements. Apple-signed code is never flagged.</p>
+</article>
+
+<article class="feature">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path><path d="M12 14v3"></path></svg>
+<h3>Quarantine you can undo</h3>
+<p>Nothing is deleted. Items move into a locked vault with a SHA-256 manifest, and you can restore one item or a whole session in one step.</p>
+</article>
+
+<article class="feature">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-7 4 14 3-7h4"></path></svg>
+<h3>Real-time monitoring</h3>
+<p>Watches for new threats as they land, and flags stealer behavior such as fake password prompts, quarantine removal and copied browser data.</p>
+</article>
+
+<article class="feature">
+<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+<h3>Security audit</h3>
+<p>Checks SIP, Gatekeeper, FileVault, the firewall, XProtect freshness and automatic security updates. Every finding is tagged with MITRE ATT&amp;CK techniques.</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="band" id="install">
+<div class="wrap">
+<p class="eyebrow">Install</p>
+<h2>Up and running in a few minutes.</h2>
+<ol class="steps">
+<li>
+<h3>Download and drag to Applications</h3>
+<p><a href="https://github.com/CyberML-LLC/cyberml-llc.github.io/releases/latest/download/MacGuardian.dmg" style="color: var(--rose)">Download MacGuardian.dmg</a>, open it, and drag <strong>MacGuardian</strong> onto <strong>Applications</strong>.</p>
+</li>
+<li>
+<h3>Install the scanning engine</h3>
+<p>MacGuardian uses the open-source <code>yara</code> engine to apply Apple's rules. Install it with <a href="https://brew.sh" style="color: var(--rose)">Homebrew</a>:</p>
+<pre class="cmd">brew install yara</pre>
+</li>
+<li>
+<h3>Open it the first time</h3>
+<p>This early release is not yet notarized by Apple, so macOS asks you to confirm the first launch. You only do this once.</p>
+<ul>
+<li><strong>macOS 15 Sequoia or later:</strong> double-click MacGuardian and click <strong>Done</strong>. Then open <strong>System Settings › Privacy &amp; Security</strong>, scroll down to Security and click <strong>Open Anyway</strong>.</li>
+<li><strong>macOS 14 Sonoma:</strong> right-click MacGuardian in Applications, choose <strong>Open</strong>, then click <strong>Open</strong>.</li>
+<li><strong>Or in Terminal:</strong></li>
+</ul>
+<pre class="cmd">xattr -dr com.apple.quarantine /Applications/MacGuardian.app</pre>
+</li>
+<li>
+<h3>Grant Full Disk Access (recommended)</h3>
+<p>To scan protected folders such as Mail, Safari and Messages, add MacGuardian under <strong>System Settings › Privacy &amp; Security › Full Disk Access</strong>.</p>
+</li>
+</ol>
+<p style="margin: 32px 0 0; color: var(--muted); max-width: 860px">A command-line scanner comes inside the app, for scripting and <code>sudo</code> scans: <code>/Applications/MacGuardian.app/Contents/Helpers/macguardian scan</code></p>
+</div>
+</section>
+</main>
+
+<footer class="site">
+<div class="wrap">
+<span class="left"><img src="/assets/logo.jpg" alt="CyberML logo" width="40" height="40">© 2026 CyberML LLC. All rights reserved.</span>
+<span class="right"><a href="/">cyberml.ai</a><a href="/#contact">Contact</a></span>
+</div>
+</footer>
+
+</body>
+</html>
