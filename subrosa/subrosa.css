@@ -63,6 +63,8 @@ header.site nav { display: flex; flex-wrap: wrap; align-items: center; justify-c
 .btn.primary:hover { color: var(--bg); background: #f48ab0; }
 .btn.ghost { border: 1px solid var(--line-2); color: var(--ink); font-weight: 500; padding: 13px 23px; }
 .badge { display: inline-flex; align-items: center; gap: 8px; padding: 13px 20px; border-radius: 10px; border: 1px dashed var(--rose); color: var(--rose); font-weight: 600; cursor: default; }
+.fine { margin: 14px 0 0; font-size: 14px; color: var(--faint); }
+.fine a { color: var(--muted); }
 .soon { font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.04em; color: var(--faint); }
 
 section.band { border-top: 1px solid var(--line); }
